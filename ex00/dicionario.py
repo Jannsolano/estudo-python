@@ -1,0 +1,1 @@
+estedicionario = {"nome": "Gabe", "cidade": "Pimenta"}
